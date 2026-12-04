@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# --preview output (examples under docs/ are kept)
+/*.png
